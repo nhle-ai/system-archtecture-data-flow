@@ -1,9 +1,0 @@
-[MANUS AI COGNITIVE LOGIC] 
-                   │
-                   ▼ (Forensic Content Parsing)
-       [GITHUB REPOSITORY REGISTRY]
-                   │
-         ┌─────────┴─────────┐
-         ▼                   ▼
- [CI/CD CONTENT ENGINE]   [COMPLIANCE SIEVE GATEWAY]
- (Auto-App Updates)       (Automated Vetting Hooks)
